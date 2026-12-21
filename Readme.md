@@ -1,138 +1,68 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:080D18,100:12243A&height=220&section=header&text=MATEUS%20LAB&fontSize=60&fontColor=00D9FF&fontAlignY=42&desc=DIGITAL%20EXPERIMENTS%20%2F%20SOFTWARE%20ENGINEERING&descSize=13&descColor=A5F3C5&descAlignY=65" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0B1424&height=190&section=header&text=Mateus%20Vitor%20Ven%C3%A2ncio%20de%20Deus&fontSize=36&fontColor=FFFFFF&fontAlignY=43&desc=CI%C3%8ANCIA%20DA%20COMPUTA%C3%87%C3%83O%20%20%2F%20%20DESENVOLVIMENTO%20DE%20SOFTWARE&descSize=12&descColor=1683FF&descAlignY=65" width="100%" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Courier+New&weight=500&size=16&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=500&lines=Initializing+Mateus+Lab...;Exploring+the+world+of+technology;Turning+ideas+into+code." />
+<br/>
 
-<br>
+**Desenvolvedor em formação. Apaixonado por tecnologia e criação de soluções.**
 
-`[ SYSTEM ONLINE ]` &nbsp; `[ BRASIL - DF ]`
-
-**SOFTWARE DEVELOPMENT · DATA · TECHNOLOGY**
+[LinkedIn](https://www.linkedin.com/in/mateus-vitor-ven%C3%A2ncio-de-deus-b9bb02278) · [E-mail](mailto:mateusvenanciodedeus@gmail.com)
 
 </div>
 
 ---
 
-### `01 / ABOUT THE RESEARCHER`
+## Sobre mim
 
-> **Identity:** Mateus Vitor  
-> **Field:** Computer Science  
-> **Location:** Brasília, Brazil
+Sou estudante de **Ciência da Computação**, com interesse em engenharia de software, análise de dados e arquitetura de sistemas.
 
-Estudante de **Ciência da Computação (5º período)**, interessado em engenharia de software, análise de dados e arquitetura de sistemas.
+Tenho como objetivo desenvolver soluções eficientes e escaláveis, aprimorando constantemente meus conhecimentos em programação, estruturas de dados e desenvolvimento de aplicações.
 
-Meu objetivo é transformar conhecimento em soluções tecnológicas, explorando diferentes linguagens, ferramentas e abordagens de desenvolvimento.
+Atualmente, concentro meus estudos em **Python, Java, APIs e bancos de dados**.
 
-Atualmente, dedico meus estudos ao desenvolvimento com Python e Java, construção de APIs, bancos de dados e computação em nuvem.
+📍 Brasília – DF
 
 ---
 
-### `02 / EXPERIMENTS & PROJECTS`
+## Projetos em destaque
 
-Projetos desenvolvidos durante minha jornada de aprendizado e experimentação.
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-**[ LAB_01 ] API + AI**
-
-`PYTHON / FASTAPI`
-
-API para processamento de dados e integração com inteligência artificial.
-
-</td>
-<td width="50%" valign="top">
-
-**[ LAB_02 ] BANKING SYSTEM**
-
-`PYTHON / MYSQL`
-
-Sistema bancário com interface Tkinter, operações CRUD e persistência de dados.
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-**[ LAB_03 ] DATA STRUCTURES**
-
-`C`
-
-Implementação de listas, filas e pilhas com foco em lógica e organização de dados.
-
-</td>
-<td width="50%" valign="top">
-
-**[ LAB_04 ] BANKING SYSTEM**
-
-`JAVA / OOP`
-
-Aplicação bancária com conceitos de programação orientada a objetos.
-
-</td>
-</tr>
-</table>
+| Projeto | Descrição | Tecnologias |
+|---|---|---|
+| API com inteligência artificial | Processamento de dados e integração com IA. | Python · FastAPI |
+| Sistema bancário | Interface gráfica e operações CRUD. | Python · MySQL |
+| Estruturas de dados | Implementação de listas, filas e pilhas. | C |
+| Sistema bancário | Aplicação com programação orientada a objetos. | Java |
 
 ---
 
-### `03 / TECHNOLOGY DATABASE`
-
-**PROGRAMMING LANGUAGES**
-
-<p>
-<img src="https://skillicons.dev/icons?i=python,java,c,html,css,js" />
-</p>
-
-**DATABASES & FRAMEWORKS**
-
-<p>
-<img src="https://skillicons.dev/icons?i=mysql,mongodb,fastapi" />
-</p>
-
-**DEVELOPMENT ENVIRONMENT**
-
-<p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,pycharm,idea" />
-</p>
-
----
-
-### `04 / SYSTEM ANALYTICS`
+## Tecnologias
 
 <div align="center">
 
-<img width="95%" src="https://github-readme-stats.vercel.app/api?username=SEU_USUARIO&show_icons=true&hide_border=true&bg_color=080D18&title_color=00D9FF&icon_color=00D9FF&text_color=A5F3C5&rank_icon=github" />
-
-<br>
-
-<img width="95%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SEU_USUARIO&layout=compact&hide_border=true&bg_color=080D18&title_color=00D9FF&text_color=A5F3C5" />
+<img src="https://skillicons.dev/icons?i=python,java,c,html,css,js,mysql,mongodb,git,github,vscode,pycharm,idea" />
 
 </div>
 
 ---
 
-### `05 / ESTABLISH CONNECTION`
+## Atividade no GitHub
 
 <div align="center">
 
-<a href="mailto:mateusvenanciodedeus@gmail.com">
-<img src="https://img.shields.io/badge/EMAIL-080D18?style=for-the-badge&logo=gmail&logoColor=00D9FF" />
-</a>
+<img height="160" src="https://github-readme-stats.vercel.app/api?username=SEU_USUARIO&show_icons=true&hide_border=true&bg_color=0B1424&title_color=1683FF&icon_color=1683FF&text_color=EAF2FF" />
 
-<a href="https://www.linkedin.com/in/mateus-vitor-ven%C3%A2ncio-de-deus-b9bb02278">
-<img src="https://img.shields.io/badge/LINKEDIN-080D18?style=for-the-badge&logo=linkedin&logoColor=00D9FF" />
-</a>
+<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SEU_USUARIO&layout=compact&hide_border=true&bg_color=0B1424&title_color=1683FF&text_color=EAF2FF" />
 
-<br><br>
+</div>
 
-`[ CONNECTION ESTABLISHED ]`
+---
 
-**Every experiment starts with an idea.**
+<div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:12243A,100:080D18&height=110&section=footer" width="100%" />
+**Mateus Vitor Venâncio de Deus**
 
-<sub>MATEUS LAB © 2026 · DIGITAL EXPERIMENTS</sub>
+Desenvolvendo conhecimento. Construindo soluções.
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0B1424&height=5&section=footer" width="100%" />
 
 </div>
