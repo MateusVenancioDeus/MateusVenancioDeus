@@ -1,28 +1,22 @@
 <!-- ================= CABEÇALHO ================= -->
 
-<div align="center">
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=007BFF&height=180&section=header&text=Mateus%20Vitor%20Venâncio%20de%20Deus&fontSize=42&animation=fadeIn&fontAlignY=35&fontColor=ffffff" width="100%" alt="Mateus Vitor Venâncio de Deus"/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=007BFF&height=180&section=header&text=Mateus%20Vitor%20Venâncio%20de%20Deus&fontSize=42&animation=fadeIn&fontAlignY=35&fontColor=ffffff" width="100%" alt="Mateus Vitor Venâncio de Deus"/>
+  <br/>
 
-<br/>
+  <strong>Estudante de Ciência da Computação | Python Developer</strong>
 
-<h3>Estudante de Ciência da Computação | Python Developer</h3>
+  <br/><br/>
 
-<p>
-  Desenvolvendo conhecimentos em programação, tecnologia e análise de dados.
+  <a href="https://www.linkedin.com/in/mateus-vitor-ven%C3%A2ncio-de-deus-b9bb02278">
+    <img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  &nbsp;&nbsp;
+  <a href="mailto:mateusvenanciodedeus@gmail.com">
+    <img src="https://img.shields.io/badge/GMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
+  </a>
 </p>
-
-<br/>
-
-<a href="https://www.linkedin.com/in/mateus-vitor-ven%C3%A2ncio-de-deus-b9bb02278">
-  <img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-</a>
-&nbsp;&nbsp;
-<a href="mailto:mateusvenanciodedeus@gmail.com">
-  <img src="https://img.shields.io/badge/GMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
-</a>
-
-</div>
 
 ---
 
@@ -52,7 +46,9 @@ Dedico-me ao aprimoramento contínuo em lógica de programação e resolução d
 API para processamento de dados e integração com inteligência artificial.
 </p>
 
-<strong>Tecnologias utilizadas:</strong>
+<br/>
+
+<strong>Tecnologias utilizadas</strong>
 
 <p>
 <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
@@ -69,7 +65,9 @@ API para processamento de dados e integração com inteligência artificial.
 Sistema com interface gráfica desenvolvida em Tkinter, operações CRUD e integração com banco de dados MySQL.
 </p>
 
-<strong>Tecnologias utilizadas:</strong>
+<br/>
+
+<strong>Tecnologias utilizadas</strong>
 
 <p>
 <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
@@ -89,7 +87,9 @@ Sistema com interface gráfica desenvolvida em Tkinter, operações CRUD e integ
 Implementações de listas, filas e pilhas, com foco em lógica, organização de dados e desempenho.
 </p>
 
-<strong>Tecnologia utilizada:</strong>
+<br/>
+
+<strong>Tecnologia utilizada</strong>
 
 <p>
 <img src="https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=white"/>
@@ -105,11 +105,13 @@ Implementações de listas, filas e pilhas, com foco em lógica, organização d
 Aplicação bancária orientada a objetos, explorando organização de classes e boas práticas de POO.
 </p>
 
-<strong>Tecnologias utilizadas:</strong>
+<br/>
+
+<strong>Tecnologias utilizadas</strong>
 
 <p>
 <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white"/>
-<img src="https://img.shields.io/badge/POO-263B55?style=flat-square"/>
+<img src="https://img.shields.io/badge/POO-203B5C?style=flat-square"/>
 </p>
 
 </td>
@@ -124,81 +126,83 @@ Aplicação bancária orientada a objetos, explorando organização de classes e
 
 <table width="100%">
 <tr>
-<td width="50%" valign="top">
 
-<h3 align="center">💻 Linguagens</h3>
+<td width="25%" align="center" valign="top">
 
-<p align="center">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="45" alt="Python"/>
-&nbsp;&nbsp;&nbsp;&nbsp;
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" width="45" alt="Java"/>
-&nbsp;&nbsp;&nbsp;&nbsp;
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" width="45" alt="C"/>
-</p>
+<h3>💻 Linguagens</h3>
 
-<p align="center">
-Python &nbsp; · &nbsp; Java &nbsp; · &nbsp; C
-</p>
+<br/>
 
-</td>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="38" alt="Python"/>
+&nbsp;
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" width="38" alt="Java"/>
+&nbsp;
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" width="38" alt="C"/>
 
-<td width="50%" valign="top">
+<br/><br/>
 
-<h3 align="center">🌐 Desenvolvimento Web</h3>
-
-<p align="center">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" width="45" alt="HTML5"/>
-&nbsp;&nbsp;&nbsp;&nbsp;
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" width="45" alt="CSS3"/>
-&nbsp;&nbsp;&nbsp;&nbsp;
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" width="45" alt="JavaScript"/>
-</p>
-
-<p align="center">
-HTML5 &nbsp; · &nbsp; CSS3 &nbsp; · &nbsp; JavaScript
-</p>
-
-</td>
-</tr>
-
-<tr>
-<td width="50%" valign="top">
-
-<h3 align="center">🗄️ Bancos de Dados</h3>
-
-<p align="center">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" width="45" alt="MySQL"/>
-&nbsp;&nbsp;&nbsp;&nbsp;
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" width="45" alt="MongoDB"/>
-</p>
-
-<p align="center">
-MySQL &nbsp; · &nbsp; MongoDB
-</p>
+<sub>Python · Java · C</sub>
 
 </td>
 
-<td width="50%" valign="top">
+<td width="25%" align="center" valign="top">
 
-<h3 align="center">🛠️ Ferramentas</h3>
+<h3>🌐 Desenvolvimento Web</h3>
 
-<p align="center">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" width="38" alt="Git"/>
-&nbsp;&nbsp;
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg" width="38" alt="GitHub"/>
-&nbsp;&nbsp;
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg" width="38" alt="VS Code"/>
-&nbsp;&nbsp;
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pycharm/pycharm-original.svg" width="38" alt="PyCharm"/>
-&nbsp;&nbsp;
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/intellij/intellij-original.svg" width="38" alt="IntelliJ IDEA"/>
-</p>
+<br/>
 
-<p align="center">
-Git · GitHub · VS Code · PyCharm · IntelliJ
-</p>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" width="38" alt="HTML5"/>
+&nbsp;
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" width="38" alt="CSS3"/>
+&nbsp;
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" width="38" alt="JavaScript"/>
+
+<br/><br/>
+
+<sub>HTML5 · CSS3 · JavaScript</sub>
 
 </td>
+
+<td width="25%" align="center" valign="top">
+
+<h3>🗄️ Bancos de Dados</h3>
+
+<br/>
+
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" width="42" alt="MySQL"/>
+&nbsp;&nbsp;
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" width="42" alt="MongoDB"/>
+
+<br/><br/>
+
+<sub>MySQL · MongoDB</sub>
+
+</td>
+
+<td width="25%" align="center" valign="top">
+
+<h3>🛠️ Ferramentas</h3>
+
+<br/>
+
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" width="34" alt="Git"/>
+&nbsp;
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg" width="34" alt="GitHub"/>
+&nbsp;
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg" width="34" alt="VS Code"/>
+
+<br/><br/>
+
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pycharm/pycharm-original.svg" width="34" alt="PyCharm"/>
+&nbsp;
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/intellij/intellij-original.svg" width="34" alt="IntelliJ IDEA"/>
+
+<br/><br/>
+
+<sub>Git · GitHub · VS Code · PyCharm · IntelliJ</sub>
+
+</td>
+
 </tr>
 </table>
 
@@ -206,23 +210,21 @@ Git · GitHub · VS Code · PyCharm · IntelliJ
 
 <!-- ================= CONTATO ================= -->
 
-<div align="center">
-
 ## ✉️ Contato
 
-<p>
-Entre em contato comigo pelos canais abaixo:
+<p align="center">
+  Entre em contato comigo através dos canais abaixo.
 </p>
 
-<a href="mailto:mateusvenanciodedeus@gmail.com">
-  <img src="https://img.shields.io/badge/ENVIAR_EMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Enviar e-mail"/>
-</a>
-&nbsp;&nbsp;
-<a href="https://www.linkedin.com/in/mateus-vitor-ven%C3%A2ncio-de-deus-b9bb02278">
-  <img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-</a>
-
-</div>
+<p align="center">
+  <a href="mailto:mateusvenanciodedeus@gmail.com">
+    <img src="https://img.shields.io/badge/ENVIAR_EMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Enviar e-mail"/>
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/mateus-vitor-ven%C3%A2ncio-de-deus-b9bb02278">
+    <img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+</p>
 
 <!-- ================= RODAPÉ ================= -->
 
