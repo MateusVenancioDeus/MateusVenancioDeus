@@ -2,13 +2,9 @@
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=007BFF&height=180&section=header&text=Mateus%20Vitor%20Venâncio%20de%20Deus&fontSize=42&animation=fadeIn&fontAlignY=35&fontColor=ffffff" width="100%" alt="Mateus Vitor Venâncio de Deus"/>
-
   <br/>
-
   <strong>Estudante de Ciência da Computação | Python Developer</strong>
-
   <br/><br/>
-
   <a href="https://www.linkedin.com/in/mateus-vitor-ven%C3%A2ncio-de-deus-b9bb02278">
     <img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
@@ -24,7 +20,7 @@
 
 ## 💻 Sobre mim
 
-Estudante de **Ciência da Computação (7º período)**, com interesse em engenharia de software, análise de dados e arquitetura de sistemas.
+Estudante de **Ciência da Computação**, atualmente no 7º período, com interesse em engenharia de software, análise de dados e arquitetura de sistemas.
 
 Dedico-me ao aprimoramento contínuo em lógica de programação e resolução de problemas complexos, buscando aplicar as melhores práticas de desenvolvimento para criar soluções eficientes e escaláveis.
 
@@ -46,34 +42,29 @@ Dedico-me ao aprimoramento contínuo em lógica de programação e resolução d
 API para processamento de dados e integração com inteligência artificial.
 </p>
 
-<br/>
-
-<strong>Tecnologias utilizadas</strong>
-
 <p>
+<strong>Tecnologias utilizadas</strong>
+</p>
+
 <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
 <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"/>
-</p>
 
 </td>
-
 <td width="50%" valign="top">
 
-<h3>💻 Sistema Bancário</h3>
+<h3>💻 Sistema Bancário (Python + MySQL)</h3>
 
 <p>
-Sistema com interface gráfica desenvolvida em Tkinter, operações CRUD e integração com banco de dados MySQL.
+Sistema com interface gráfica desenvolvida em Tkinter, operações CRUD e integração com banco de dados.
 </p>
 
-<br/>
-
-<strong>Tecnologias utilizadas</strong>
-
 <p>
+<strong>Tecnologias utilizadas</strong>
+</p>
+
 <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
 <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white"/>
 <img src="https://img.shields.io/badge/Tkinter-203B5C?style=flat-square"/>
-</p>
 
 </td>
 </tr>
@@ -84,19 +75,16 @@ Sistema com interface gráfica desenvolvida em Tkinter, operações CRUD e integ
 <h3>📦 Estruturas de Dados em C</h3>
 
 <p>
-Implementações de listas, filas e pilhas, com foco em lógica, organização de dados e desempenho.
+Implementações de listas, filas e pilhas com foco em lógica, organização de dados e desempenho.
 </p>
-
-<br/>
-
-<strong>Tecnologia utilizada</strong>
 
 <p>
-<img src="https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=white"/>
+<strong>Tecnologia utilizada</strong>
 </p>
 
-</td>
+<img src="https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=white"/>
 
+</td>
 <td width="50%" valign="top">
 
 <h3>☕ Sistema Bancário (Java)</h3>
@@ -105,14 +93,12 @@ Implementações de listas, filas e pilhas, com foco em lógica, organização d
 Aplicação bancária orientada a objetos, explorando organização de classes e boas práticas de POO.
 </p>
 
-<br/>
-
-<strong>Tecnologias utilizadas</strong>
-
 <p>
+<strong>Tecnologias utilizadas</strong>
+</p>
+
 <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white"/>
 <img src="https://img.shields.io/badge/POO-203B5C?style=flat-square"/>
-</p>
 
 </td>
 </tr>
@@ -127,17 +113,17 @@ Aplicação bancária orientada a objetos, explorando organização de classes e
 <table width="100%">
 <tr>
 
-<td width="25%" align="center" valign="top">
+<td width="25%" align="center" valign="middle">
 
-<h3>💻 Linguagens</h3>
+<strong>💻 Linguagens</strong>
 
-<br/>
+<br/><br/>
 
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="38" alt="Python"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="36" alt="Python"/>
 &nbsp;
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" width="38" alt="Java"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" width="36" alt="Java"/>
 &nbsp;
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" width="38" alt="C"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" width="36" alt="C"/>
 
 <br/><br/>
 
@@ -145,17 +131,17 @@ Aplicação bancária orientada a objetos, explorando organização de classes e
 
 </td>
 
-<td width="25%" align="center" valign="top">
+<td width="25%" align="center" valign="middle">
 
-<h3>🌐 Desenvolvimento Web</h3>
+<strong>🌐 Web</strong>
 
-<br/>
+<br/><br/>
 
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" width="38" alt="HTML5"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" width="36" alt="HTML5"/>
 &nbsp;
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" width="38" alt="CSS3"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" width="36" alt="CSS3"/>
 &nbsp;
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" width="38" alt="JavaScript"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" width="36" alt="JavaScript"/>
 
 <br/><br/>
 
@@ -163,15 +149,15 @@ Aplicação bancária orientada a objetos, explorando organização de classes e
 
 </td>
 
-<td width="25%" align="center" valign="top">
+<td width="25%" align="center" valign="middle">
 
-<h3>🗄️ Bancos de Dados</h3>
+<strong>🗄️ Bancos de Dados</strong>
 
-<br/>
+<br/><br/>
 
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" width="42" alt="MySQL"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" width="40" alt="MySQL"/>
 &nbsp;&nbsp;
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" width="42" alt="MongoDB"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" width="40" alt="MongoDB"/>
 
 <br/><br/>
 
@@ -179,23 +165,21 @@ Aplicação bancária orientada a objetos, explorando organização de classes e
 
 </td>
 
-<td width="25%" align="center" valign="top">
+<td width="25%" align="center" valign="middle">
 
-<h3>🛠️ Ferramentas</h3>
-
-<br/>
-
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" width="34" alt="Git"/>
-&nbsp;
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg" width="34" alt="GitHub"/>
-&nbsp;
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg" width="34" alt="VS Code"/>
+<strong>🛠️ Ferramentas</strong>
 
 <br/><br/>
 
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pycharm/pycharm-original.svg" width="34" alt="PyCharm"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" width="30" alt="Git"/>
 &nbsp;
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/intellij/intellij-original.svg" width="34" alt="IntelliJ IDEA"/>
+<img src="https://cdn.simpleicons.org/github/FFFFFF" width="30" alt="GitHub"/>
+&nbsp;
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg" width="30" alt="VS Code"/>
+&nbsp;
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pycharm/pycharm-original.svg" width="30" alt="PyCharm"/>
+&nbsp;
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/intellij/intellij-original.svg" width="30" alt="IntelliJ IDEA"/>
 
 <br/><br/>
 
@@ -213,12 +197,12 @@ Aplicação bancária orientada a objetos, explorando organização de classes e
 ## ✉️ Contato
 
 <p align="center">
-  Entre em contato comigo através dos canais abaixo.
+  Entre em contato comigo pelos canais abaixo.
 </p>
 
 <p align="center">
   <a href="mailto:mateusvenanciodedeus@gmail.com">
-    <img src="https://img.shields.io/badge/ENVIAR_EMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Enviar e-mail"/>
+    <img src="https://img.shields.io/badge/ENVIAR_EMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail"/>
   </a>
   &nbsp;&nbsp;
   <a href="https://www.linkedin.com/in/mateus-vitor-ven%C3%A2ncio-de-deus-b9bb02278">
@@ -226,7 +210,7 @@ Aplicação bancária orientada a objetos, explorando organização de classes e
   </a>
 </p>
 
-<!-- ================= RODAPÉ ================= -->
+<!-- ================= RODAPÉ ORIGINAL ================= -->
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=007BFF&height=150&section=footer" width="100%" alt="Banner Rodapé"/>
