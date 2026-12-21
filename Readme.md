@@ -1,31 +1,22 @@
 <!-- ================= CABEÇALHO ================= -->
 
-<div align="center">
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=007BFF&height=180&section=header&text=Mateus%20Vitor%20Venâncio%20de%20Deus&fontSize=42&animation=fadeIn&fontAlignY=35&fontColor=ffffff" width="100%" alt="Mateus Vitor Venâncio de Deus"/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=007BFF&height=165&section=header&text=Mateus%20Vitor%20Ven%C3%A2ncio%20de%20Deus&fontSize=40&animation=fadeIn&fontAlignY=35&fontColor=ffffff" width="100%" alt="Mateus Vitor Venâncio de Deus"/>
+  <br/>
 
-<h2>Estudante de Ciência da Computação</h2>
+  <strong>Estudante de Ciência da Computação | Python Developer</strong>
 
-<p>
-  <img src="https://img.shields.io/badge/5º_PERÍODO-087BFF?style=for-the-badge&labelColor=102B50"/>
-  <img src="https://img.shields.io/badge/DESENVOLVIMENTO_DE_SOFTWARE-102B50?style=for-the-badge"/>
-</p>
+  <br/><br/>
 
-<p>
-  <strong>Python Developer · Engenharia de Software · Análise de Dados</strong>
-</p>
-
-<p>
   <a href="https://www.linkedin.com/in/mateus-vitor-ven%C3%A2ncio-de-deus-b9bb02278">
     <img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
-  &nbsp;
+  &nbsp;&nbsp;
   <a href="mailto:mateusvenanciodedeus@gmail.com">
     <img src="https://img.shields.io/badge/GMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
   </a>
 </p>
-
-</div>
 
 ---
 
@@ -33,11 +24,11 @@
 
 ## 💻 Sobre mim
 
-Estudante de **Ciência da Computação (5º período)** com sólido interesse em engenharia de software, análise de dados e arquitetura de sistemas.
+Estudante de **Ciência da Computação (7º período)**, com interesse em engenharia de software, análise de dados e arquitetura de sistemas.
 
 Dedico-me ao aprimoramento contínuo em lógica de programação e resolução de problemas complexos, buscando aplicar as melhores práticas de desenvolvimento para criar soluções eficientes e escaláveis.
 
-📍 **Brasília – Distrito Federal**
+📍 **Brasília – DF**
 
 ---
 
@@ -55,7 +46,7 @@ Dedico-me ao aprimoramento contínuo em lógica de programação e resolução d
 API para processamento de dados e integração com inteligência artificial.
 </p>
 
-<strong>Tecnologias:</strong>
+<strong>Tecnologias utilizadas:</strong>
 
 <p>
 <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
@@ -68,10 +59,10 @@ API para processamento de dados e integração com inteligência artificial.
 <h3>💻 Sistema Bancário</h3>
 
 <p>
-Sistema com interface gráfica em Tkinter, operações CRUD e integração com banco de dados MySQL.
+Sistema com interface gráfica desenvolvida em Tkinter, operações CRUD e integração com banco de dados MySQL.
 </p>
 
-<strong>Tecnologias:</strong>
+<strong>Tecnologias utilizadas:</strong>
 
 <p>
 <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
@@ -91,7 +82,7 @@ Sistema com interface gráfica em Tkinter, operações CRUD e integração com b
 Implementações de listas, filas e pilhas, com foco em lógica, organização de dados e desempenho.
 </p>
 
-<strong>Tecnologia:</strong>
+<strong>Tecnologia utilizada:</strong>
 
 <p>
 <img src="https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=white"/>
@@ -106,11 +97,11 @@ Implementações de listas, filas e pilhas, com foco em lógica, organização d
 Aplicação bancária orientada a objetos, explorando organização de classes e boas práticas de POO.
 </p>
 
-<strong>Tecnologias:</strong>
+<strong>Tecnologias utilizadas:</strong>
 
 <p>
 <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white"/>
-<img src="https://img.shields.io/badge/POO-203B5C?style=flat-square"/>
+<img src="https://img.shields.io/badge/POO-263B55?style=flat-square"/>
 </p>
 
 </td>
@@ -138,7 +129,7 @@ Aplicação bancária orientada a objetos, explorando organização de classes e
 </p>
 
 <p align="center">
-  Python &nbsp; · &nbsp; Java &nbsp; · &nbsp; C
+Python &nbsp; · &nbsp; Java &nbsp; · &nbsp; C
 </p>
 
 </td>
@@ -155,7 +146,7 @@ Aplicação bancária orientada a objetos, explorando organização de classes e
 </p>
 
 <p align="center">
-  HTML5 &nbsp; · &nbsp; CSS3 &nbsp; · &nbsp; JavaScript
+HTML5 &nbsp; · &nbsp; CSS3 &nbsp; · &nbsp; JavaScript
 </p>
 
 </td>
@@ -173,7 +164,7 @@ Aplicação bancária orientada a objetos, explorando organização de classes e
 </p>
 
 <p align="center">
-  MySQL &nbsp; · &nbsp; MongoDB
+MySQL &nbsp; · &nbsp; MongoDB
 </p>
 
 </td>
@@ -182,19 +173,19 @@ Aplicação bancária orientada a objetos, explorando organização de classes e
 <h3 align="center">🛠️ Ferramentas</h3>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" width="37" alt="Git"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" width="38" alt="Git"/>
   &nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg" width="37" alt="GitHub"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg" width="38" alt="GitHub"/>
   &nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg" width="37" alt="VS Code"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg" width="38" alt="VS Code"/>
   &nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pycharm/pycharm-original.svg" width="37" alt="PyCharm"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pycharm/pycharm-original.svg" width="38" alt="PyCharm"/>
   &nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/intellij/intellij-original.svg" width="37" alt="IntelliJ"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/intellij/intellij-original.svg" width="38" alt="IntelliJ IDEA"/>
 </p>
 
 <p align="center">
-  Git · GitHub · VS Code · PyCharm · IntelliJ
+Git · GitHub · VS Code · PyCharm · IntelliJ
 </p>
 
 </td>
@@ -208,7 +199,7 @@ Aplicação bancária orientada a objetos, explorando organização de classes e
 ## ✉️ Contato
 
 <p>
-Estou disponível para conexões profissionais, troca de conhecimentos e oportunidades na área de tecnologia.
+Entre em contato comigo pelos canais abaixo:
 </p>
 
 <p align="center">
@@ -217,11 +208,11 @@ Estou disponível para conexões profissionais, troca de conhecimentos e oportun
   </a>
   &nbsp;&nbsp;
   <a href="https://www.linkedin.com/in/mateus-vitor-ven%C3%A2ncio-de-deus-b9bb02278">
-    <img src="https://img.shields.io/badge/VISITAR_LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+    <img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
 </p>
 
-<!-- ================= RODAPÉ ORIGINAL ================= -->
+<!-- ================= RODAPÉ ================= -->
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=007BFF&height=150&section=footer" width="100%" alt="Banner Rodapé"/>
