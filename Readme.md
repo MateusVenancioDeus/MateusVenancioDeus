@@ -1,51 +1,167 @@
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=007BFF&height=180&section=header&text=Mateus%20Vitor%20Venâncio%20de%20Deus&fontSize=42&animation=fadeIn&fontAlignY=35&fontColor=ffffff" alt="Banner Topo">
-  <br>
-  <strong>Estudante de Ciência da Computação | Python Developer</strong>
+<!-- =============== CABEÇALHO =============== -->
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:080D18,100:123B63&height=205&section=header&text=Mateus%20Vitor%20Ven%C3%A2ncio%20de%20Deus&fontSize=34&fontColor=F5F7FA&fontAlignY=38&desc=CI%C3%8ANCIA%20DA%20COMPUTA%C3%87%C3%83O%20%7C%20DESENVOLVIMENTO%20DE%20SOFTWARE&descSize=13&descColor=58A6FF&descAlignY=61" width="100%"/>
+
+<p>
+  <strong>Desenvolvendo ideias. Construindo soluções. Evoluindo através da tecnologia.</strong>
 </p>
 
-### 💻 Sobre mim
+<br/>
+
+<a href="https://www.linkedin.com/in/mateus-vitor-ven%C3%A2ncio-de-deus-b9bb02278">
+  <img src="https://img.shields.io/badge/LINKEDIN-Conectar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+</a>
+&nbsp;
+<a href="mailto:mateusvenanciodedeus@gmail.com">
+  <img src="https://img.shields.io/badge/E--MAIL-Enviar_mensagem-263B55?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail"/>
+</a>
+
+<br/><br/>
+
+<sub>BRASÍLIA · DISTRITO FEDERAL · BRASIL</sub>
+
+<br/><br/>
+
+<sub>▰ ▰ ▱ ▰ ▱ ▰ ▰ ▱ ▰ ▰ ▱ ▰ ▰</sub>
+
+</div>
+
+<!-- =============== SOBRE MIM =============== -->
+
+## ▰ 01. Sobre mim
+
+Estudante de **Ciência da Computação (5º período)**, com interesse em engenharia de software, análise de dados e arquitetura de sistemas.
+
+Dedico-me ao aprimoramento contínuo em lógica de programação e resolução de problemas, buscando aplicar boas práticas de desenvolvimento para construir soluções eficientes e escaláveis.
+
+Tenho especial interesse em explorar novas tecnologias e transformar conhecimento em projetos práticos.
+
+**Localização:** Brasília – DF
+
 ---
-Estudante de **Ciência da Computação (5º período)** com sólido interesse em engenharia de software, análise de dados e arquitetura de sistemas. Dedico-me ao aprimoramento contínuo em lógica de programação e resolução de problemas complexos, buscando aplicar as melhores práticas de desenvolvimento para criar soluções eficientes e escaláveis. Atualmente, resido em Brasília – DF.
 
-## 📂 Projetos em Destaque
+<!-- =============== PROJETOS =============== -->
 
-🚀 **API com Python (FastAPI)**  
-→ API para processamento de dados e integração com IA  
+## ▰ 02. Projetos em destaque
 
-💻 **Sistema Bancário (Python + MySQL)**  
-→ Sistema com interface Tkinter e operações CRUD em banco de dados  
+<table>
+<tr>
+<td width="50%" valign="top">
 
-📦 **Estruturas de Dados em C**  
-→ Implementações de listas, filas e pilhas com foco em desempenho  
+<h3>01 / API com Python</h3>
 
-☕ **Sistema Bancário (Java)**  
-→ Aplicação orientada a objetos com boas práticas de POO  
+<p>Desenvolvimento de uma API para processamento de dados e integração com inteligência artificial.</p>
 
-### 🤖 Linguagens e Tecnologias
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"/>
+
+</td>
+<td width="50%" valign="top">
+
+<h3>02 / Sistema Bancário</h3>
+
+<p>Sistema com interface gráfica desenvolvida em Tkinter, operações CRUD e integração com banco de dados.</p>
+
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white"/>
+<img src="https://img.shields.io/badge/Tkinter-263B55?style=flat-square"/>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<h3>03 / Estruturas de Dados</h3>
+
+<p>Implementações de listas, filas e pilhas, explorando organização de dados, lógica e fundamentos da programação.</p>
+
+<img src="https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=white"/>
+
+</td>
+<td width="50%" valign="top">
+
+<h3>04 / Sistema Bancário em Java</h3>
+
+<p>Aplicação bancária utilizando conceitos de programação orientada a objetos e organização de classes.</p>
+
+<img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white"/>
+<img src="https://img.shields.io/badge/POO-263B55?style=flat-square"/>
+
+</td>
+</tr>
+</table>
+
 ---
-<p align="left">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="32"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" width="32"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" width="32"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" width="32"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" width="32"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" width="32"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" width="32"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" width="32"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" width="32"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg" width="32"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg" width="32"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pycharm/pycharm-original.svg" width="32"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/intellij/intellij-original.svg" width="32"/>
-</p>
 
-### ✉️ Contato
+<!-- =============== TECNOLOGIAS =============== -->
+
+## ▰ 03. Linguagens e tecnologias
+
+<div align="center">
+
+**LINGUAGENS DE PROGRAMAÇÃO**
+
+<img src="https://skillicons.dev/icons?i=python,java,c,html,css,js&theme=dark"/>
+
+<br/><br/>
+
+**BANCOS DE DADOS E FRAMEWORKS**
+
+<img src="https://skillicons.dev/icons?i=mysql,mongodb,fastapi&theme=dark"/>
+
+<br/><br/>
+
+**FERRAMENTAS DE DESENVOLVIMENTO**
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,pycharm,idea&theme=dark"/>
+
+</div>
+
 ---
-<p align="left">
-  <a href="mailto:mateusvenanciodedeus@gmail.com"><img src="https://img.shields.io/badge/GMAIL-000000?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"></a>&nbsp;&nbsp;<a href="https://www.linkedin.com/in/mateus-vitor-ven%C3%A2ncio-de-deus-b9bb02278" target="_blank"><img src="https://img.shields.io/badge/LINKEDIN-000000?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-</p>
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=007BFF&height=150&section=footer" alt="Banner Rodapé">
-</p>
+<!-- =============== ESTATÍSTICAS =============== -->
+
+## ▰ 04. Atividade no GitHub
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=SEU_USUARIO&show_icons=true&hide_border=true&bg_color=080D18&title_color=58A6FF&icon_color=58A6FF&text_color=E6EDF3&rank_icon=github"/>
+
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SEU_USUARIO&layout=compact&hide_border=true&bg_color=080D18&title_color=58A6FF&text_color=E6EDF3"/>
+
+</div>
+
+---
+
+<!-- =============== CONTATO =============== -->
+
+## ▰ 05. Contato
+
+<div align="center">
+
+Estou aberto a conexões, troca de conhecimentos e oportunidades na área de tecnologia.
+
+<br/>
+
+<a href="https://www.linkedin.com/in/mateus-vitor-ven%C3%A2ncio-de-deus-b9bb02278">
+  <img src="https://img.shields.io/badge/MEU_LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+</a>
+&nbsp;
+<a href="mailto:mateusvenanciodedeus@gmail.com">
+  <img src="https://img.shields.io/badge/FALE_COMIGO-263B55?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail"/>
+</a>
+
+<br/><br/>
+
+<sub>▰ ▱ ▰ ▰ ▱ ▰ ▱ ▰ ▰ ▱</sub>
+
+<p><strong>Grandes ideias começam com uma linha de código.</strong></p>
+
+<sub>Mateus Vitor Venâncio de Deus · Brasília, Brasil</sub>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:123B63,100:080D18&height=110&section=footer" width="100%"/>
+
+</div>
+```
